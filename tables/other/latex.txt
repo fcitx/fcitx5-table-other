@@ -307,8 +307,9 @@ Length=20
 \boxdot ⊡
 \vdash ⊢
 \dashv ⊣
-\bot ⊤
-\perp ⊥
+\top ⊤
+\bot ⊥
+\perp ⟂
 \vDash ⊧
 \models ⊨
 \Vdash ⊩
