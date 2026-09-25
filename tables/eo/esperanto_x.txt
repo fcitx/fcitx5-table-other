@@ -1,0 +1,49 @@
+### redistribute
+### This table under LGPL-2.1 or later
+KeyCode=abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ
+Length=3
+Prompt=
+ConstructPhrase=
+[Data]
+cx ĉ
+gx ĝ
+hx ĥ
+jx ĵ
+sx ŝ
+ux ŭ
+cX ĉ
+gX ĝ
+hX ĥ
+jX ĵ
+sX ŝ
+uX ŭ
+Cx Ĉ
+Gx Ĝ
+Hx Ĥ
+Jx Ĵ
+Sx Ŝ
+Ux Ŭ
+CX Ĉ
+GX Ĝ
+HX Ĥ
+JX Ĵ
+SX Ŝ
+UX Ŭ
+cxx cx
+gxx gx
+hxx hx
+jxx jx
+sxx sx
+uxx ux
+Cxx Cx
+Gxx Gx
+Hxx Hx
+Jxx Jx
+Sxx Sx
+Uxx Ux
+CXX CX
+GXX GX
+HXX HX
+JXX JX
+SXX SX
+UXX UX

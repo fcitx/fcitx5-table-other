@@ -21,6 +21,7 @@ set(DEPRECATED_TABLE_NAMES
 set(TABLE_NAMES
   am/amharic
   ar/arabic
+  eo/esperanto_x
   ml/malayalam-phonetic
   ta/tamil-remington
   other/cns11643
